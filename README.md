@@ -28,6 +28,3 @@ La carga inicial procede de las dos fotos de la planilla y del flyer suministrad
 
 - npm run build compila el frontend y verifica TypeScript.
 - npm test prueba las reglas de recargo y el circuito local de comprobantes con datos de prueba y estado temporal. Puede ejecutarse desde un clon limpio.
-
-# exodo
-# exodo
