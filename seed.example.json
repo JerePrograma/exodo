@@ -1,0 +1,27 @@
+{
+  "group": {
+    "school": "Escuela de configuración",
+    "locality": "",
+    "course": "Curso por configurar",
+    "phone": "",
+    "product": "",
+    "cashPrice": 0,
+    "installmentCount": 5
+  },
+  "transfer": {
+    "alias": "",
+    "holders": []
+  },
+  "categories": [
+    "Publicidad",
+    "Deportes",
+    "Uniformes Escolares",
+    "Egresados"
+  ],
+  "sources": [
+    "Planilla 1",
+    "Planilla 2"
+  ],
+  "notes": [],
+  "students": []
+}

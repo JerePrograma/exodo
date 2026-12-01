@@ -1,0 +1,166 @@
+{
+  "group": {
+    "school": "Escuela de prueba",
+    "locality": "Localidad de prueba",
+    "course": "Curso de prueba",
+    "phone": "0000000000",
+    "product": "Indumentaria de prueba",
+    "cashPrice": 125000,
+    "installmentCount": 5
+  },
+  "transfer": {
+    "alias": "ALIAS_DE_PRUEBA",
+    "holders": [
+      "TITULAR DE PRUEBA"
+    ]
+  },
+  "categories": [
+    "Publicidad",
+    "Deportes",
+    "Uniformes Escolares",
+    "Egresados"
+  ],
+  "sources": [
+    "Planilla 1",
+    "Planilla 2"
+  ],
+  "notes": [],
+  "students": [
+    {
+      "id": 1,
+      "name": "ESTUDIANTE DE PRUEBA A",
+      "status": "active",
+      "snapshots": [
+        [
+          {
+            "kind": "paid",
+            "amount": 27000,
+            "text": "27000",
+            "settled": true
+          },
+          {
+            "kind": "paid",
+            "amount": 27600,
+            "text": "27600",
+            "uncertain": true
+          },
+          {
+            "kind": "overdue",
+            "amount": 35750,
+            "text": "35750"
+          },
+          null,
+          null
+        ],
+        [
+          {
+            "kind": "paid",
+            "amount": 27000,
+            "text": "27000",
+            "settled": true
+          },
+          {
+            "kind": "paid",
+            "amount": 27600,
+            "text": "27600",
+            "uncertain": true
+          },
+          {
+            "kind": "overdue",
+            "amount": 35750,
+            "text": "35750"
+          },
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "name": "ESTUDIANTE DE PRUEBA B",
+      "status": "active",
+      "snapshots": [
+        [
+          {
+            "kind": "paid",
+            "amount": 28000,
+            "text": "28000"
+          },
+          {
+            "kind": "paid",
+            "amount": 27500,
+            "text": "27500"
+          },
+          {
+            "kind": "overdue",
+            "amount": 35750,
+            "text": "35750"
+          },
+          null,
+          null
+        ],
+        [
+          {
+            "kind": "paid",
+            "amount": 28000,
+            "text": "28000"
+          },
+          {
+            "kind": "paid",
+            "amount": 27500,
+            "text": "27500"
+          },
+          {
+            "kind": "paid",
+            "amount": 27500,
+            "text": "27500"
+          },
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "name": "ESTUDIANTE DE PRUEBA C",
+      "status": "cash",
+      "snapshots": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "name": "ESTUDIANTE DE PRUEBA D",
+      "status": "crossed",
+      "snapshots": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    }
+  ]
+}

@@ -1,9 +1,12 @@
 # Éxodo · Demo local de cuotas
 
-Aplicación propia en React y TypeScript, con un servidor Node local y persistencia en archivos para la demostración. Requiere Node 24. Desde esta carpeta:
+Aplicación en React y TypeScript, con servidor Node local y persistencia en archivos. Requiere Node 24. Desde esta carpeta:
 
     npm ci
     npm run build
+
+Antes de iniciar, colocá los datos autorizados en seed.json. Para abrir una instancia vacía en Windows, ejecutá `Copy-Item seed.example.json seed.json` si todavía no existe seed.json. El archivo de ejemplo define la estructura del curso y deja vacíos el padrón y los datos de transferencia.
+
     npm start
 
 Abrí el portal en http://127.0.0.1:3148. La terminal muestra el enlace privado al panel con el acceso de esta instalación. Si la ejecución carece de terminal interactiva, el enlace queda en .runtime/panel-url.txt.
@@ -24,7 +27,7 @@ La carga inicial procede de las dos fotos de la planilla y del flyer suministrad
 ## Verificación
 
 - npm run build compila el frontend y verifica TypeScript.
-- npm test prueba las reglas de recargo y el circuito local de comprobantes con un estado temporal.
+- npm test prueba las reglas de recargo y el circuito local de comprobantes con datos de prueba y estado temporal. Puede ejecutarse desde un clon limpio.
 
 # exodo
 # exodo
